@@ -31,7 +31,7 @@
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-node-core-test": "^0.2.2",
     "eslint-plugin-prettier": "^5.5.7",
-    "globals": "^17.13.0",
+    "globals": "^17.14.0",
     "prettier": "^3.10.1"
   },
   "engines": {
